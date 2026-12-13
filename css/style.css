@@ -301,3 +301,7 @@ main.home h2 { font-size: 1.6rem; border-bottom: 3px solid var(--sea); padding-b
 @media (max-width:480px){.pkg-price strong{white-space:nowrap;font-size:.95em}}
 
 @media (max-width:480px){.price-table th,.price-table td{padding:9px 10px}.price-table td:last-child{white-space:normal}.price-table td:first-child{width:45%}}
+.price-table.wide{max-width:720px}
+.price-table.wide td:first-child{white-space:nowrap}
+.price-table.wide td:last-child{white-space:normal}
+@media (max-width:600px){.price-table.wide{width:calc(100% + 20px);max-width:none;margin-left:-10px;margin-right:-10px}.price-table.wide td:first-child{width:auto}.price-table.wide td:first-child small{display:block}.price-table.wide th,.price-table.wide td{padding:8px 10px}}
