@@ -299,3 +299,5 @@ main.home h2 { font-size: 1.6rem; border-bottom: 3px solid var(--sea); padding-b
 .pkg-checkin{margin:-.2em 0 .6em;font-size:.92em;color:#00796b;font-weight:600}
 .tag.ow{background:#e3f2fd;color:#0d47a1}
 @media (max-width:480px){.pkg-price strong{white-space:nowrap;font-size:.95em}}
+
+@media (max-width:480px){.price-table th,.price-table td{padding:9px 10px}.price-table td:last-child{white-space:normal}.price-table td:first-child{width:45%}}
