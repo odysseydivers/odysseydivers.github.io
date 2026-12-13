@@ -1,7 +1,7 @@
 # 小琉球丨奧之海潛水 Odyssey Divers 網站
 
-- 網址：https://wlkb0414.github.io/odysseydivers/
-- Repo：wlkb0414/odysseydivers（main 分支根目錄由 GitHub Pages 發布，有 `.nojekyll`）
+- 網址：https://odysseydivers.github.io/
+- Repo：odysseydivers/odysseydivers.github.io（main 分支根目錄由 GitHub Pages 發布，有 `.nojekyll`）
 - 純 HTML／CSS，沒有建置步驟。改完 push 到 main，大約 1 分鐘上線。
 - 2026-12-06 從舊 Wix 網站（maxwang68.wixsite.com/odysseydivers）搬過來，之後逐頁改版。
 
