@@ -17,7 +17,7 @@
 | courses/enriched-air.html | 高氧潛水員 |
 | courses/fun-dive.html | Fun Diving（岸潛／船潛價格、複習課、裝備租借、套裝行程） |
 | courses/tech-diving.html | 技術潛水 TDI（六堂課：DPV、入門、側掛、進階高氧、減壓、CCR；先修條件已依 TDI 準則 0126 版填入，時間費用暫寫 LINE 洽詢） |
-| en/*.html | 英文版：Try Scuba、OW、AOW、Enriched Air、Fun Diving |
+| en/*.html | 英文版：Try Scuba、OW、AOW、Enriched Air、Fun Diving、Technical Diving (TDI)（en/tech-diving.html，時間費用同中文版寫 Ask on LINE） |
 | gallery.html | 相簿（js/lightbox.js 放大） |
 | transport.html | 交通資訊（怎麼到東港碼頭、計程車） |
 | booking.html | 代訂項目：船班與票價、機車、島上活動、BBQ、住客體驗潛水優惠（選單「交通與代訂」） |
@@ -54,7 +54,7 @@
 
 需要店家提供資料的項目（資料表在本機 `claude用資料\奧之海網站盤點\`）：
 
-- 技術潛水：每堂課的時間、費用、裝備租借 → `技術潛水資料表.md`（先修條件已完成）；資料齊了再做英文版
+- 技術潛水：每堂課的時間、費用、裝備租借 → `技術潛水資料表.md`（先修條件已完成）；資料齊了中英文頁一起補
 - 第二位教練介紹卡 → `新教練介紹問卷.md`
 - 每日行程、信任感（數字、Google 商家、學員回饋）、FAQ 補充 → `第二批資料表.md`
 - 網址：目前用免費的 odysseydivers.github.io。若之後買 `odysseydivers.tw`（約 NT$800／年，odysseydivers.com 已被他人註冊），再綁 GitHub Pages 並開 https。
@@ -62,10 +62,8 @@
 不用等資料、想做時可以做：
 
 - 英文版 OW／AOW 的住宿交通套裝（2026-12 使用者說先不用）
-- 技術潛水英文版
-- 首頁「找我們」和每頁頁尾的聯絡順序，改成 LINE、IG、FB（聯絡頁按鈕列已是這個順序）
-- 技術潛水「適合誰」把 DPV 那一行移到最前面（使用者尚未決定）
-- 聯絡表單從沒實際送出測試過新的代訂欄位，建議填一筆確認收信
-- 住宿須知最後一段「設施與其他」是保留的舊規定，確認是否仍適用
+- 聯絡表單從沒實際送出測試過新的代訂欄位，建議用手機填一筆確認收信
+
+2026-12-18 已完成：技術潛水英文版、全站頁尾聯絡順序改為 LINE、IG、FB、技術潛水「適合誰」DPV 移到第一項（中英文）。住宿須知最後一段「設施與其他」確認保留。
 
 需要店家確認的推測內容：AOW「2–3 天」、高氧「半天起」、首頁 Fun Diving 卡片照片、技術潛水課程卡的學習重點。
