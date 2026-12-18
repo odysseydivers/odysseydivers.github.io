@@ -15,7 +15,7 @@
 | courses/open-water.html | 開放水域潛水員 OW |
 | courses/advanced-open-water.html | 進階開放水域潛水員 AOW |
 | courses/enriched-air.html | 高氧潛水員 |
-| courses/fun-dive.html | 放呆潛水（岸潛／船潛價格、複習課、裝備租借、套裝行程） |
+| courses/fun-dive.html | Fun Diving（岸潛／船潛價格、複習課、裝備租借、套裝行程） |
 | courses/tech-diving.html | 技術潛水 TDI（六堂課，時間費用暫寫 LINE 洽詢） |
 | en/*.html | 英文版：Try Scuba、OW、AOW、Enriched Air、Fun Diving |
 | gallery.html | 相簿（js/lightbox.js 放大） |
@@ -43,4 +43,4 @@
 - 每日行程、信任感（數字、Google 商家、學員回饋）、FAQ 補充 → `第二批資料表.md`
 - 自有網域
 
-需要店家確認的推測內容：AOW「2–3 天」、高氧「半天起」、首頁放呆潛水卡片照片、技術潛水課程卡的學習重點。
+需要店家確認的推測內容：AOW「2–3 天」、高氧「半天起」、首頁 Fun Diving 卡片照片、技術潛水課程卡的學習重點。
