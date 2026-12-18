@@ -16,7 +16,7 @@
 | courses/advanced-open-water.html | 進階開放水域潛水員 AOW |
 | courses/enriched-air.html | 高氧潛水員 |
 | courses/fun-dive.html | 放呆潛水（岸潛／船潛價格、複習課、裝備租借、套裝行程） |
-| courses/tech-diving.html | 技術潛水 TDI（五堂課，時間費用暫寫 LINE 洽詢） |
+| courses/tech-diving.html | 技術潛水 TDI（六堂課，時間費用暫寫 LINE 洽詢） |
 | en/*.html | 英文版：Try Scuba、OW、AOW、Enriched Air、Fun Diving |
 | gallery.html | 相簿（js/lightbox.js 放大） |
 | transport.html | 交通資訊 |
