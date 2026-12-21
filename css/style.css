@@ -306,3 +306,6 @@ main.home h2 { font-size: 1.6rem; border-bottom: 3px solid var(--sea); padding-b
 .price-table.wide td:first-child{white-space:nowrap}
 .price-table.wide td:last-child{white-space:normal}
 @media (max-width:600px){.price-table.wide{width:calc(100% + 20px);max-width:none;margin-left:-10px;margin-right:-10px}.price-table.wide td:first-child{width:auto}.price-table.wide td:first-child small{display:block}.price-table.wide th,.price-table.wide td{padding:8px 10px}}
+
+/* 價格更新日期（geo-preview） */
+.price-date { font-size: .9em; color: #666; margin: .2em 0 1em; }

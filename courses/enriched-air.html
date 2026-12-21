@@ -6,6 +6,114 @@
 <title>高氧潛水員課程 | 小琉球丨奧之海潛水 Odyssey Divers</title>
 <meta name="description" content="小琉球奧之海潛水 Odyssey Divers：水肺潛水、體驗潛水、SSI / SDI 潛水課程、背包客房。">
 <link rel="stylesheet" href="../css/style.css">
+<!-- TODO（店家請補；沒有資料就不編，所以下列欄位先不放進 JSON-LD）：
+  LocalBusiness：街道地址 streetAddress、郵遞區號 postalCode、座標 geo、營業時間 openingHoursSpecification、價格區間 priceRange、店面／環境照片 image、Google 商家評價 aggregateRating
+  價格：頁面上的「價格更新日期」暫填 2026-12-21，待店家確認真正的更新日
+  logo：目前用 images/logo-white.png（白色透明版），若有適合搜尋結果的方形 logo 請提供 -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "LocalBusiness",
+      "@id": "https://odysseydivers.github.io/#business",
+      "name": "奧之海潛水 Odyssey Divers",
+      "alternateName": "Odyssey Divers",
+      "url": "https://odysseydivers.github.io/",
+      "logo": "https://odysseydivers.github.io/images/logo-white.png",
+      "telephone": "+886920309066",
+      "email": "odysseydivers68@gmail.com",
+      "description": "小琉球奧之海潛水 Odyssey Divers：水肺潛水、體驗潛水、SSI / SDI 潛水課程、背包客房。",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "小琉球",
+        "addressCountry": "TW"
+      },
+      "sameAs": [
+        "https://www.instagram.com/odysseydivers",
+        "https://www.facebook.com/odysseydiving",
+        "https://lin.ee/zwYmDRZ"
+      ]
+    },
+    {
+      "@type": "Course",
+      "@id": "https://odysseydivers.github.io/courses/enriched-air.html#course",
+      "name": "SSI / SDI 高氧潛水員課程",
+      "description": "高氧氣瓶的氧氣濃度比一般空氣高一些，氮氣吸收較少，在同一個深度可以停留比較久。課程內容有教材、影片、知識複習、期末測驗和模擬狀況，在小琉球上課。",
+      "provider": {
+        "@id": "https://odysseydivers.github.io/#business"
+      },
+      "inLanguage": "zh-Hant",
+      "coursePrerequisites": "年滿 15 歲，持有開放水域潛水員證照（PADI、SSI、SDI、CMAS、NAUI 皆可）。",
+      "hasCourseInstance": {
+        "@type": "CourseInstance",
+        "courseMode": "onsite",
+        "location": {
+          "@type": "Place",
+          "name": "小琉球"
+        }
+      },
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "方案 1：課程＋高氧潛水（約需一天）",
+          "priceCurrency": "TWD",
+          "url": "https://odysseydivers.github.io/courses/enriched-air.html",
+          "price": "8000",
+          "description": "教材、SSI / SDI 證照申請費、兩支高氧氣瓶潛水＋導潛"
+        },
+        {
+          "@type": "Offer",
+          "name": "方案 2：純課程（約需 4–5 小時）",
+          "priceCurrency": "TWD",
+          "url": "https://odysseydivers.github.io/courses/enriched-air.html",
+          "price": "5000",
+          "description": "教材、SSI / SDI 證照申請費"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://odysseydivers.github.io/courses/enriched-air.html#faq",
+      "inLanguage": "zh-Hant",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "高氧是背氧氣瓶潛水嗎？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "不是。高氧氣瓶裡的氧氣比例比一般空氣高一些，氮氣比較少，所以在同一個深度可以待得比較久。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "兩個方案差在哪裡？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "方案 1 包含兩支高氧氣瓶潛水和導潛，學完馬上下水實際用；方案 2 只有課程本身，適合時間比較少，或之後再安排潛水的朋友。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "我的 OW 是 PADI 的，可以上嗎？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "可以。PADI、SSI、SDI、CMAS、NAUI 的開放水域潛水員證照都可以。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "潛水後多久可以搭飛機？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "國際潛水醫學的一般建議：單次免減壓潛水後至少間隔 12 小時；一天多支或連續多天潛水，建議至少 18 小時。要搭飛機回程的朋友，請把行程排鬆一點。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
 </head>
 <body>
 <header class="site-header">
@@ -50,7 +158,8 @@
 <p>簡單來說，一般休閒潛水使用的氣瓶（不是氧氣瓶喔！）填充的是一般空氣。高氧氣瓶的氧氣濃度比一般空氣高一些，身體吸收的氮氣較少，在同一個深度就可以停留比較久。</p>
 <h2>為什麼要學高氧？</h2>
 <p>學會潛水之後，隨著潛水支數增加、和潛伴到處潛水旅遊，你會發現潛得愈深，可以停留的時間就愈短。原因在開放水域潛水員課程中，教練應該都有提到。當難得一見的生物悠然出現時，你一定不希望因為停留時間到了，被迫上升到較淺的深度，錯過感動的時刻。高氧潛水可以減少這樣的情況，因為在同一個深度，可以停留的時間比使用一般空氣更久；對重複潛水來說，也是好處多多喔！</p>
-<h2>方案與費用</h2>
+<h2>高氧潛水員課程要多少錢、包含什麼？</h2>
+<p class="price-date"><strong>價格更新日期：2026-12-21</strong>（暫填，待店家確認）</p>
 <div class="plan-cards">
 <div class="plan"><h3>方案 1：課程＋高氧潛水</h3><p class="fee-price">NT$ 8,000</p><p class="plan-time">約需一天</p><ul class="fee-list inc"><li>教材</li><li>SSI / SDI 證照申請費</li><li>兩支高氧氣瓶潛水＋導潛</li></ul></div>
 <div class="plan"><h3>方案 2：純課程</h3><p class="fee-price">NT$ 5,000</p><p class="plan-time">約需 4–5 小時</p><ul class="fee-list inc"><li>教材</li><li>SSI / SDI 證照申請費</li></ul></div>
@@ -58,21 +167,21 @@
 <p><strong>課程內容：</strong>高氧潛水員教材、影片、知識複習、期末測驗、模擬狀況</p>
 <p><strong>受訓資格：</strong>15 歲以上，持有開放水域潛水員證照（PADI、SSI、SDI、CMAS、NAUI 皆可）</p>
 <p><strong>上課地點：</strong>小琉球</p>
-<h2>常見問題</h2>
+<h2>高氧潛水員課程常見問題</h2>
 <div class="faq">
 <details><summary>高氧是背氧氣瓶潛水嗎？</summary><p>不是。高氧氣瓶裡的氧氣比例比一般空氣高一些，氮氣比較少，所以在同一個深度可以待得比較久。</p></details>
 <details><summary>兩個方案差在哪裡？</summary><p>方案 1 包含兩支高氧氣瓶潛水和導潛，學完馬上下水實際用；方案 2 只有課程本身，適合時間比較少，或之後再安排潛水的朋友。</p></details>
 <details><summary>我的 OW 是 PADI 的，可以上嗎？</summary><p>可以。PADI、SSI、SDI、CMAS、NAUI 的開放水域潛水員證照都可以。</p></details>
 <details><summary>潛水後多久可以搭飛機？</summary><p>國際潛水醫學的一般建議：單次免減壓潛水後至少間隔 12 小時；一天多支或連續多天潛水，建議至少 18 小時。要搭飛機回程的朋友，請把行程排鬆一點。</p></details>
 </div>
-<h2>聯絡方式</h2>
+<h2>想詢問或報名，怎麼聯絡奧之海？</h2>
 <p>Email：<a href="mailto:odysseydivers68@gmail.com">odysseydivers68@gmail.com</a><br>
 電話：<a href="tel:+886920309066">0920-309-066</a><br>
 LINE：<a href="https://lin.ee/zwYmDRZ" target="_blank" rel="noopener">@238ivxaf</a><br>
 Facebook：<a href="https://www.facebook.com/odysseydiving" target="_blank" rel="noopener">Odyssey Divers</a></p>
 </article>
 <section class="pathway">
-<h2>你的潛水進修路線</h2>
+<h2>學完這一步之後，潛水還能怎麼進修？</h2>
 <ol>
   <li class="step"><a class="step-in" href="../courses/try-scuba.html"><span class="num">1</span><strong>體驗潛水</strong><small>免證照，先下水看看</small></a></li>
   <li class="step"><a class="step-in" href="../courses/open-water.html"><span class="num">2</span><strong>開放水域 OW</strong><small>拿到第一張證照</small></a></li>
